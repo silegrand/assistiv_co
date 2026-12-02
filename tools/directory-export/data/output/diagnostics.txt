@@ -1,4 +1,4 @@
-Run started 2026-11-01 12:52 UTC against https://involvekent.org.uk
+Run started 2026-12-02 01:38 UTC against https://involvekent.org.uk
 Route 1: WordPress REST API
   /wp-json/ : HTTP 200
   post types: article, attachment, case_study, guide, job, mec-events, modula-gallery, nav_menu_item, page, post, print_page, service, wp_block, wp_font_face, wp_font_family, wp_global_styles, wp_navigation, wp_template, wp_template_part
@@ -19,109 +19,110 @@ Route 1: WordPress REST API
 Route 2: XML sitemap crawl
   sitemap https://involvekent.org.uk/sitemap_index.xml : HTTP 200
   sitemap index lists 18 sub-sitemaps
-  collected 1333 listing URLs
-  parsed 25/1333
-  parsed 50/1333
-  parsed 75/1333
-  parsed 100/1333
-  parsed 125/1333
-  parsed 150/1333
-  parsed 175/1333
-  parsed 200/1333
-  parsed 225/1333
-  parsed 250/1333
-  parsed 275/1333
-  parsed 300/1333
-  parsed 325/1333
-  parsed 350/1333
-  parsed 375/1333
-  parsed 400/1333
-  parsed 425/1333
-  parsed 450/1333
-  parsed 475/1333
-  parsed 500/1333
-  parsed 525/1333
-  parsed 550/1333
-  parsed 575/1333
-  parsed 600/1333
-  parsed 625/1333
-  parsed 650/1333
-  parsed 675/1333
-  parsed 700/1333
-  parsed 725/1333
-  parsed 750/1333
-  parsed 775/1333
-  parsed 800/1333
-  parsed 825/1333
-  parsed 850/1333
-  parsed 875/1333
-  parsed 900/1333
-  parsed 925/1333
-  parsed 950/1333
-  parsed 975/1333
-  parsed 1000/1333
-  parsed 1025/1333
-  parsed 1050/1333
-  parsed 1075/1333
-  parsed 1100/1333
-  parsed 1125/1333
-  parsed 1150/1333
-  parsed 1175/1333
-  parsed 1200/1333
-  parsed 1225/1333
-  parsed 1250/1333
-  parsed 1275/1333
-  parsed 1300/1333
-  parsed 1325/1333
+  collected 1354 listing URLs
+  parsed 25/1354
+  parsed 50/1354
+  parsed 75/1354
+  parsed 100/1354
+  parsed 125/1354
+  parsed 150/1354
+  parsed 175/1354
+  parsed 200/1354
+  parsed 225/1354
+  parsed 250/1354
+  parsed 275/1354
+  parsed 300/1354
+  parsed 325/1354
+  parsed 350/1354
+  parsed 375/1354
+  parsed 400/1354
+  parsed 425/1354
+  parsed 450/1354
+  parsed 475/1354
+  parsed 500/1354
+  parsed 525/1354
+  parsed 550/1354
+  parsed 575/1354
+  parsed 600/1354
+  parsed 625/1354
+  parsed 650/1354
+  parsed 675/1354
+  parsed 700/1354
+  parsed 725/1354
+  parsed 750/1354
+  parsed 775/1354
+  parsed 800/1354
+  parsed 825/1354
+  parsed 850/1354
+  parsed 875/1354
+  parsed 900/1354
+  parsed 925/1354
+  parsed 950/1354
+  parsed 975/1354
+  parsed 1000/1354
+  parsed 1025/1354
+  parsed 1050/1354
+  parsed 1075/1354
+  parsed 1100/1354
+  parsed 1125/1354
+  parsed 1150/1354
+  parsed 1175/1354
+  parsed 1200/1354
+  parsed 1225/1354
+  parsed 1250/1354
+  parsed 1275/1354
+  parsed 1300/1354
+  parsed 1325/1354
+  parsed 1350/1354
 Category pass: mapping listings to categories
   category sitemap: 40 categories
     Abuse: 35 of 35
-    Accessing food: 44 of 44
-    Advocacy and Information, advice and guidance: 139 of 139
+    Accessing food: 45 of 45
+    Advocacy and Information, advice and guidance: 142 of 142
     Animals and nature: 23 of 23
-    Arts and crafts: 108 of 108
+    Arts and crafts: 110 of 110
     Befriending: 24 of 24
     Bereavement: 22 of 22
-    Carers support: 32 of 32
-    Community centres and warm spaces: 50 of 50
+    Carers support: 30 of 30
+    Community centres and warm spaces: 51 of 51
     Counselling: 43 of 43
-    Day centres and Dementia: 82 of 82
+    Day centres and Dementia: 87 of 87
     Employment: 18 of 18
     End of life: 27 of 27
     Faith groups: 12 of 12
-    Parent and family support: 114 of 114
-    Gambling Harms: 3 of 3
-    Gardening: 26 of 26
-    Getting online: 19 of 19
-    Groups and Community Activities: 696 of 696
-    Health: 284 of 284
+    Parent and family support: 113 of 113
+    Gambling Harms: 7 of 7
+    Gardening: 27 of 27
+    Getting online: 17 of 17
+    Groups and Community Activities: 708 of 708
+    Health: 291 of 291
     Healthier lifestyle: 25 of 25
     Helplines: 60 of 60
-    Hobbies and interests: 219 of 219
-    Independent living and help at home: 98 of 98
+    Hobbies and interests: 222 of 222
+    Independent living and help at home: 99 of 99
     Mental Health: 44 of 44
-    Movement and balance: 78 of 78
+    Movement and balance: 79 of 79
     Neurodivergent groups: 11 of 11
     Online groups and activities: 17 of 17
-    Parent and family activities: 69 of 69
-    Peer and support groups: 125 of 125
-    Skills, education and training: 106 of 106
-    Social groups and coffee mornings: 188 of 188
-    Specific health conditions: 62 of 62
-    Sport and fitness: 59 of 59
-    Support Services and Self-help: 665 of 665
+    Parent and family activities: 70 of 70
+    Peer and support groups: 127 of 127
+    Skills, education and training: 104 of 104
+    Social groups and coffee mornings: 198 of 198
+    Specific health conditions: 63 of 63
+    Sport and fitness: 60 of 60
+    Support Services and Self-help: 669 of 669
     Transport: 9 of 9
     Veterans: 10 of 10
     Volunteering groups: 11 of 11
-    Walks: 30 of 30
-    Wellbeing: 35 of 35
-  categories mapped: 40 categories, 1331/1333 listings tagged
+    Walks: 32 of 32
+    Wellbeing: 36 of 36
+  categories mapped: 40 categories, 1352/1354 listings tagged
 ========================================================
-RESULT: 1333 entries
-  with email        : 1254
-  with phone        : 1207
-  with organisation : 1330
-  with categories   : 1331
+RESULT: 1354 entries
+  with email        : 1275
+  with phone        : 1224
+  with organisation : 1351
+  with categories   : 1352
   distinct categories: 40
   SQLite: output/directory.db
   CSV   : output/directory.csv
